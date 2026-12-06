@@ -24,10 +24,10 @@ const config: Config = {
       mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
     },
     fontSize: {
-      'hero-mobile': ['clamp(2.375rem, 12vw, 6.5rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
-      hero: ['clamp(4rem, 13.5vw, 14rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
+      'hero-mobile': ['clamp(2.25rem, 11.5vw, 6.25rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
+      hero: ['clamp(4rem, 11.2vw, 10.75rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
       h2: ['clamp(2.5rem, 8vw, 7rem)', { lineHeight: '0.92', letterSpacing: '-0.035em' }],
-      'roadmap-bg': ['clamp(3.25rem, 12vw, 11rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
+      'roadmap-bg': ['clamp(1.375rem, 5.8vw, 6rem)', { lineHeight: '0.95', letterSpacing: '-0.03em' }],
       contact: ['clamp(2.25rem, 10.5vw, 9.5rem)', { lineHeight: '0.94', letterSpacing: '-0.035em' }],
       numeral: ['clamp(4rem, 9vw, 7.5rem)', { lineHeight: '0.9', letterSpacing: '-0.035em' }],
       metric: ['clamp(2rem, 3.5vw, 3rem)', { lineHeight: '1', letterSpacing: '-0.02em' }],

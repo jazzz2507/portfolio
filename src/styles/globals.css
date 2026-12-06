@@ -80,8 +80,24 @@ section[id] {
 }
 
 .text-stroke-fg3 {
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--fg-3);
+  color: var(--bg);
+  -webkit-text-stroke: 3px var(--fg-3);
+  paint-order: stroke fill;
+}
+
+@keyframes roadmap-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.roadmap-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: roadmap-marquee 28s linear infinite;
 }
 
 .film-grain {
@@ -248,5 +264,9 @@ section[id] {
 
   .portrait-img {
     transition: none;
+  }
+
+  .roadmap-marquee-track {
+    animation: none;
   }
 }
