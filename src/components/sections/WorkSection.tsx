@@ -30,7 +30,7 @@ export const WorkSection = memo(function WorkSection() {
   const useStickyDesktop = isDesktop && !prefersReducedMotion;
 
   return (
-    <section id="work" aria-labelledby="work-heading" className="relative py-24 lg:py-40">
+    <section id="work" aria-labelledby="work-heading" className="relative pt-24 pb-12 lg:pt-40 lg:pb-16">
       <BlueprintGrid />
 
       <Container className="relative">

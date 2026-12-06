@@ -30,7 +30,7 @@ export interface StackRow {
 export interface ProjectLink {
   readonly label: string;
   readonly href: string;
-  readonly kind: 'live' | 'github';
+  readonly kind: 'live' | 'github' | 'email';
 }
 
 export interface ProjectMetric {
@@ -171,7 +171,13 @@ export const PROJECTS: readonly ProjectItem[] = [
       { numericValue: 0, label: 'ARITHMETIC ERRORS' },
       { numericValue: 90, suffix: '-DAY', label: 'PROJECTIONS' },
     ],
-    links: [],
+    links: [
+      {
+        label: 'CODE ON REQUEST',
+        href: 'mailto:jashwanth2507@gmail.com?subject=Buy%20or%20Wait%3F%20source%20code%20request',
+        kind: 'email',
+      },
+    ],
   },
   {
     index: '03',
@@ -189,7 +195,13 @@ export const PROJECTS: readonly ProjectItem[] = [
       { numericValue: 4, label: 'ENGINES' },
       { numericValue: 3, label: 'LANGUAGES' },
     ],
-    links: [],
+    links: [
+      {
+        label: 'CODE ON REQUEST',
+        href: 'mailto:jashwanth2507@gmail.com?subject=DeepTrace%20source%20code%20request',
+        kind: 'email',
+      },
+    ],
   },
   {
     index: '04',

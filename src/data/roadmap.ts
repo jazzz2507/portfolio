@@ -19,7 +19,7 @@ export const ROADMAP_ENTRIES: readonly RoadmapEntry[] = [
   {
     phase: 'SHIPPED',
     title: 'Hackathon builds',
-    body: 'Buy or Wait? built solo for the HackerRank Orchestrate Hackathon; BrandCrucible, a 7-stage Gemini pipeline built in a 35-hour sprint; and DeepTrace (Voice Guard), a multimodal deepfake detection system built around SIH2026 and the NexusTiQ24 Solo GenAI Hackathon using wav2vec2, ViT/SigLIP, and OpenCV.',
+    body: 'Buy or Wait? built solo for the HackerRank Orchestrate Hackathon; BrandCrucible, a 7-stage Gemini pipeline built in a 35-hour sprint; and DeepTrace (Voice Guard), a multimodal deepfake detection system built around SIH 2026 and the NexusTiQ24 Solo GenAI Hackathon using wav2vec2, ViT/SigLIP, and OpenCV.',
     status: 'shipped',
   },
   {

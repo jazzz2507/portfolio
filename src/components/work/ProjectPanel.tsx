@@ -50,17 +50,20 @@ export function ProjectPanel({ project, isPinned = false }: ProjectPanelProps) {
 
           {project.links.length > 0 && (
             <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 font-mono-spec text-mono-label uppercase">
-              {project.links.map((link) => (
-                <EditorialLink
-                  key={link.href}
-                  href={link.href}
-                  external
-                  arrow="up-right"
-                  dataProjectLink
-                >
-                  {link.label}
-                </EditorialLink>
-              ))}
+              {project.links.map((link) => {
+                const isEmail = link.kind === 'email';
+                return (
+                  <EditorialLink
+                    key={link.href}
+                    href={link.href}
+                    external={!isEmail}
+                    arrow={isEmail ? 'none' : 'up-right'}
+                    dataProjectLink
+                  >
+                    {link.label}
+                  </EditorialLink>
+                );
+              })}
             </div>
           )}
         </div>

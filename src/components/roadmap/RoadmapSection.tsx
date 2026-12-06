@@ -18,7 +18,7 @@ export const RoadmapSection = memo(function RoadmapSection() {
     <section
       id="roadmap"
       aria-labelledby="roadmap-heading"
-      className="relative py-24 lg:py-40 overflow-x-clip"
+      className="relative pt-12 pb-24 lg:pt-16 lg:pb-40 overflow-x-clip"
     >
       <Container className="relative">
         <div className="relative">

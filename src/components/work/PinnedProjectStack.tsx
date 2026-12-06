@@ -29,7 +29,9 @@ function StickyCard({
   return (
     <div
       ref={cardRef}
-      className={`min-h-screen sticky top-12 ${zClass} bg-bg border-t border-rule`}
+      className={`${
+        nextTriggerRef ? 'min-h-screen sticky top-12' : 'relative'
+      } ${zClass} bg-bg border-t border-rule`}
     >
       {mounted && nextTriggerRef && (
         <ScrollTargetBridge

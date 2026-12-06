@@ -39,7 +39,7 @@ export function TopBar() {
               aria-expanded={menuOpen}
               aria-controls="mobile-primary-nav"
               onClick={() => setMenuOpen((prev) => !prev)}
-              className="md:hidden min-h-6 px-1 font-mono-spec text-mono-label uppercase text-fg"
+              className="md:hidden min-h-6 py-2 px-2 font-mono-spec text-mono-label uppercase text-fg"
             >
               {menuOpen ? 'Close' : 'Menu'}
             </button>
@@ -84,7 +84,7 @@ export function TopBar() {
                 key={item.href}
                 href={item.href}
                 onClick={(event) => handleNavClick(event, item.href)}
-                className="font-mono-spec text-mono-label uppercase whitespace-nowrap"
+                className="py-2 font-mono-spec text-mono-label uppercase whitespace-nowrap"
               >
                 {item.label}
               </EditorialLink>
