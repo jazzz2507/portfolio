@@ -67,9 +67,9 @@ export const IDENTITY: IdentityContent = {
   surnameInitial: 'S',
   fullName: 'Jashwanth S',
   location: 'Chennai, Tamil Nadu, India',
-  headline: 'Second-year CSE undergraduate building full-stack web apps, GenAI pipelines, and applied AI/ML systems.',
+  headline: 'Second-year CSE undergraduate building full-stack web apps and applied AI/ML systems.',
   subline: 'CGPA 8.99/10 · Rajalakshmi Engineering College (Anna University)',
-  positioning: 'Targeting Full-Stack, GenAI & AI/ML Engineering internships.',
+  positioning: 'Targeting Full-Stack & AI/ML Engineering internships.',
   statusLabel: 'CHENNAI, IN // OPEN FOR INTERNSHIPS',
 };
 
@@ -77,7 +77,7 @@ export const WORK_INTRO =
   'Four shipped engineering systems spanning multi-stage GenAI pipelines, deterministic financial verification, multimodal deepfake detection, and student matchmaking.';
 
 export const CONTACT: ContactContent = {
-  statement: 'Open for Full-Stack, GenAI & AI/ML internships.',
+  statement: 'Open for Full-Stack & AI/ML internships.',
   email: 'jashwanth2507@gmail.com',
   profiles: [
     {

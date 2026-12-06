@@ -16,6 +16,7 @@ const config: Config = {
       accent: 'var(--accent)',
       'accent-ink': 'var(--accent-ink)',
       'bar-accent': 'var(--bar-accent)',
+      'dot-accent': 'var(--bar-accent)',
     },
     fontFamily: {
       display: ['"Bricolage Grotesque Variable"', '"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
